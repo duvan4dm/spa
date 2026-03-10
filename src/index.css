@@ -1,0 +1,174 @@
+/* Importamos una fuente elegante y minimalista de Google */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap');
+
+/* Variables de colores suaves */
+:root {
+  --color-fondo: #FAF8F5; /* Beige muy clarito */
+  --color-texto: #4A4A4A; /* Gris oscuro, más suave que el negro puro */
+  --color-primario: #8FA28C; /* Verde salvia suave */
+  --color-primario-oscuro: #738570;
+  --color-blanco: #FFFFFF;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+}
+
+/* --- BARRA DE NAVEGACIÓN --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: var(--color-fondo);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav-logo {
+  font-weight: 600;
+  font-size: 24px;
+  color: var(--color-primario);
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--color-texto);
+  font-weight: 400;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--color-primario);
+}
+
+
+/* --- HERO (IMAGEN GRANDE) --- */
+.hero {
+  height: 80vh;
+  /* Reemplazamos el enlace de internet por la ruta a tu archivo local */
+  background-image: linear-gradient(rgba(250, 248, 245, 0.3), rgba(250, 248, 245, 0.7)), url('./assets/spafondo.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: var(--color-texto);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+/* --- BOTONES --- */
+.btn-principal {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  padding: 15px 30px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.btn-principal:hover {
+  background-color: var(--color-primario-oscuro);
+}
+
+/* --- SECCIONES GENERALES --- */
+.seccion {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.seccion h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+/* --- SERVICIOS --- */
+.grid-servicios {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.tarjeta-servicio {
+  padding: 40px 20px;
+  border-radius: 8px;
+  width: 250px;
+  min-height: 220px; /* Las hacemos más altas para que se vea la imagen */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white; /* Texto blanco */
+  transition: transform 0.3s ease; /* Efecto suave de movimiento */
+}
+
+/* Un pequeño efecto para que floten cuando pasas el mouse */
+.tarjeta-servicio:hover {
+  transform: translateY(-10px); 
+}
+
+.tarjeta-servicio h3 {
+  color: white;
+  margin-top: 0;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.8); /* Sombrita para leer bien */
+}
+
+.tarjeta-servicio p {
+  color: #f0f0f0;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+}
+
+/* --- FORMULARIO Y CITAS --- */
+.contenedor-reservas {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: var(--color-blanco);
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+  text-align: left;
+}
+
+.formulario-cita {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formulario-cita input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: 'Montserrat', sans-serif;
+}
